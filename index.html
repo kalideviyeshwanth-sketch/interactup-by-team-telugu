@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6d28d9">
+  <title>InteractUp by Team Telugu — Free Global Public Speaking, Debate & Leadership Community</title>
+  <link rel="icon" type="image/png" href="https://interactup.in/assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="backdrop" id="backdrop"></div>
+
+  <div class="shell">
+    <!-- EXACT 11-ITEM SIDEBAR, MAX REMODELED -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+      <div class="sb-top">
+        <button class="sb-toggle" id="btn-sb-toggle" aria-label="Toggle sidebar">
+          <svg viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+        </button>
+        <div class="sb-brand" data-view="home">
+          <img src="https://interactup.in/assets/images/logo.png" alt="InteractUp">
+          <strong>InteractUp</strong>
+          <em>Team Telugu</em>
+        </div>
+      </div>
+
+      <div class="role-switch" role="group" aria-label="Switch panel mode">
+        <button class="role-btn active" data-role="user">User</button>
+        <button class="role-btn" data-role="admin">Admin</button>
+      </div>
+
+      <button class="sb-search" id="btn-cmd">
+        <span>⌘ Search anything...</span>
+        <span class="kbd">Ctrl K</span>
+      </button>
+
+      <nav class="sb-nav">
+        <div class="sb-group">Core Platform</div>
+        <button class="nav-item active" data-view="home">
+          <svg viewBox="0 0 24 24"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></svg>
+          <span class="nav-label">Home Lounge</span>
+        </button>
+        <button class="nav-item" data-view="immersion">
+          <svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>
+          <span class="nav-label">Immersion</span>
+        </button>
+        <button class="nav-item" data-view="booth">
+          <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><line x1="12" y1="18" x2="12" y2="22"/></svg>
+          <span class="nav-label">Speak Booth</span>
+          <span class="nav-pill em">AI</span>
+        </button>
+        <button class="nav-item" data-view="gallery">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M21 15l-5-5L5 20"/></svg>
+          <span class="nav-label">Event Gallery</span>
+        </button>
+
+        <div class="sb-group">Arena &amp; Growth</div>
+        <button class="nav-item" data-view="streak">
+          <svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg>
+          <span class="nav-label">Streak Arena</span>
+          <span class="nav-pill">3D</span>
+        </button>
+        <button class="nav-item" data-view="matchmaker">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/></svg>
+          <span class="nav-label">Circle Matches</span>
+        </button>
+        <button class="nav-item" data-view="announcements">
+          <svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span class="nav-label">Announcements</span>
+          <span class="nav-pill rs">3</span>
+        </button>
+
+        <div class="sb-group">Ecosystem</div>
+        <button class="nav-item" data-view="committee">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M8.2 12.2L7 21l5-2.5L17 21l-1.2-8.8"/></svg>
+          <span class="nav-label">Core Committee</span>
+          <span class="nav-pill">16</span>
+        </button>
+        <button class="nav-item" data-view="startup">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg>
+          <span class="nav-label">Startup Launch</span>
+        </button>
+        <button class="nav-item" data-view="nutrients">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-45 12 12)"/></svg>
+          <span class="nav-label">Mind Nutrients</span>
+        </button>
+        <button class="nav-item" id="btn-impact">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+          <span class="nav-label">Impact &amp; Brand</span>
+        </button>
+      </nav>
+
+      <div class="sb-footer">
+        <button class="sb-btn" id="btn-theme"><span id="t-ico">🌙</span><span class="sb-ft-text" id="t-lbl">Midnight Neon</span></button>
+        <button class="sb-btn subtle" id="btn-login"><span>🔒</span><span class="sb-ft-text">Team Login</span></button>
+      </div>
+    </aside>
+
+    <!-- VIEWPORT -->
+    <main class="viewport" id="viewport">
+      <!-- Mobile Bar -->
+      <div class="mob-bar">
+        <button class="sb-toggle" id="btn-mob-open" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </button>
+        <div class="sb-brand" data-view="home">
+          <img src="https://interactup.in/assets/images/logo.png" alt="Logo" style="width:26px;height:26px;">
+          <strong>InteractUp</strong>
+        </div>
+        <button class="btn btn-outline btn-sm" id="btn-mob-admin">Admin</button>
+      </div>
+
+      <!-- ==================== HOME LOUNGE (MAX REMODELED) ==================== -->
+      <section id="view-home" class="view-panel active">
+        <div class="hero-sec" id="about">
+          <div class="hero-grid">
+            <div>
+              <div class="eyebrow em"><span class="dot-live"></span> Global &amp; Pan-India Ecosystem • 6,000+ Voices</div>
+              <h1 class="h1">
+                You don't have to be <span class="grad-text">great to start,</span> but you have to start to be great.
+              </h1>
+              <p class="hero-sub">
+                A 100% free global public speaking, debate &amp; leadership ecosystem for students, working professionals, and founders — supercharged with a live <strong>AI Speaker Booth</strong>, <strong>Pan-India Audit Atlas</strong>, and <strong>3D Streak Arena</strong>.
+              </p>
+              <div class="hero-ctas">
+                <button class="btn btn-primary" data-view="booth">🎙 Launch AI Booth</button>
+                <button class="btn btn-outline" data-view="matchmaker">Find Your Circle</button>
+                <a class="btn btn-linkedin" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" target="_blank" rel="noopener">Join WhatsApp ↗</a>
+              </div>
+              <div class="hero-aud-row">
+                <button class="aud-chip" data-scroll="sec-eco">🎙️ <strong>Students</strong> Free Clubs</button>
+                <button class="aud-chip" data-scroll="sec-campus">🏛️ <strong>Colleges</strong> Chapters</button>
+                <button class="aud-chip" data-scroll="sec-projects">💼 <strong>Live Projects</strong> 45+ Cities</button>
+              </div>
+            </div>
+
+            <div class="stage-wrap">
+              <div class="float-pill tl"><span class="dot-live"></span> 6,000+ Active Voices</div>
+              <div class="float-pill tr">🏛️ 45+ Campus Chapters</div>
+
+              <div class="stage-card" id="stage-card">
+                <div class="stage-slide active" style="background-image:url('https://interactup.in/assets/images/hologram_speaking.png'),linear-gradient(135deg,#312e81,#0f172a);"></div>
+                <div class="stage-slide" style="background-image:url('https://interactup.in/assets/images/hologram_friends.png'),linear-gradient(135deg,#064e3b,#0f172a);"></div>
+                <div class="stage-slide" style="background-image:url('https://interactup.in/assets/images/hologram_stage.png'),linear-gradient(135deg,#4c1d95,#0f172a);"></div>
+                <div class="stage-scrim"></div>
+                <div class="stage-dots" id="stage-dots">
+                  <button class="sdot active" data-si="0"></button>
+                  <button class="sdot" data-si="1"></button>
+                  <button class="sdot" data-si="2"></button>
+                </div>
+                <div class="stage-caption">
+                  <h4 id="st-title">Want to improve public speaking? 🗣</h4>
+                  <p id="st-desc">Crush stage anxiety in Mrs. Shweta Shukla's small-group fluency sessions.</p>
+                </div>
+              </div>
+
+              <div class="float-wave-card" data-view="booth">
+                <div style="display:flex;justify-content:space-between;align-items:center;font-family:var(--font-mono);font-size:0.62rem;color:#a78bfa;">
+                  <span>● AI SPEAKER BOOTH</span>
+                  <span style="color:#34d399;">LIVE</span>
+                </div>
+                <canvas id="hero-mini-wave"></canvas>
+                <div style="font-size:0.74rem;font-weight:700;color:#f8fafc;">Detect filler words in 30s →</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-kpi-strip">
+            <div class="kpi-cell"><strong data-count="6000" data-suffix="+">6,000+</strong><span>Community Members Pan-India</span></div>
+            <div class="kpi-cell"><strong data-count="45" data-suffix="+">45+</strong><span>Campus Chapters &amp; Hubs</span></div>
+            <div class="kpi-cell"><strong data-count="120" data-suffix="+">120+</strong><span>Debate &amp; Speaking Showcases</span></div>
+            <div class="kpi-cell"><strong data-count="98" data-suffix="%">98%</strong><span>Reported Stage Fear Reduction</span></div>
+          </div>
+        </div>
+
+        <!-- COMPETITIONS DECK (Redesigned!) -->
+        <div class="container" style="padding-top:18px;">
+          <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:14px;margin-bottom:22px;">
+            <div>
+              <div class="eyebrow rs">🔥 Active Competitions • 8 Live</div>
+              <h2 class="h2">Don't just watch. <span class="grad-text">Jump in.</span></h2>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <button class="btn btn-outline btn-sm" id="btn-all-comps">View All (8)</button>
+              <button class="btn btn-outline btn-sm" id="btn-comp-impact">🌟 Impact Report</button>
+            </div>
+          </div>
+
+          <div class="comp-deck">
+            <div class="comp-hero-card">
+              <div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px;">
+                  <span class="badge a" id="cd-badge" style="background:rgba(251,191,36,0.18);color:#fde68a;"></span>
+                  <span class="badge e" id="cd-prize" style="background:rgba(52,211,153,0.18);color:#6ee7b7;"></span>
+                </div>
+                <h3 style="font-family:var(--font-display);font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.18;margin-bottom:12px;" id="cd-title"></h3>
+                <p style="font-size:0.9rem;color:#cbd5e1;line-height:1.65;" id="cd-desc"></p>
+              </div>
+              <div>
+                <div class="comp-countdown" style="margin-bottom:18px;">
+                  <div class="cd-box"><strong id="t-d">14</strong><span>Days</span></div>
+                  <div class="cd-box"><strong id="t-h">09</strong><span>Hrs</span></div>
+                  <div class="cd-box"><strong id="t-m">42</strong><span>Min</span></div>
+                  <div class="cd-box"><strong id="t-s">18</strong><span>Sec</span></div>
+                </div>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                  <a class="btn btn-primary" id="cd-cta" href="#" target="_blank" rel="noopener">Apply Now &amp; Register ↗</a>
+                  <button class="btn btn-outline" id="cd-save" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.22);color:#fff;">☆ Save</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="comp-queue" id="comp-queue"></div>
+          </div>
+        </div>
+
+        <!-- OUR WORK PROMISE -->
+        <div class="container" style="padding-top:12px;">
+          <div style="margin-bottom:22px;">
+            <div class="eyebrow">Our Work Promise</div>
+            <h2 class="h2">Development &amp; <span class="grad-text">Happiness</span> for every track</h2>
+          </div>
+          <div class="promise-grid">
+            <div class="card p-card">
+              <div class="p-icon">🎓</div>
+              <span class="badge v" style="margin-bottom:8px;">Students</span>
+              <h3 class="h3" style="margin-bottom:8px;">Leadership, Careers &amp; Execution</h3>
+              <p style="font-size:0.86rem;color:var(--muted);">Build real confidence, crack interviews, and ship pan-India industry work while still in college.</p>
+              <div class="p-chips"><span class="p-chip">CV &amp; Interviews</span><span class="p-chip">Live Projects</span><span class="p-chip">Internships</span><span class="p-chip">AI Updates</span></div>
+            </div>
+            <div class="card p-card em">
+              <div class="p-icon">💼</div>
+              <span class="badge e" style="margin-bottom:8px;">Working Professionals</span>
+              <h3 class="h3" style="margin-bottom:8px;">Domain Circles, Wealth &amp; Meetups</h3>
+              <p style="font-size:0.86rem;color:var(--muted);">Cross-industry peer circles across Engineering, Medical, Law, Management, Finance &amp; Tech.</p>
+              <div class="p-chips"><span class="p-chip">City Meetups</span><span class="p-chip">Referrals</span><span class="p-chip">Wealth Circle</span><span class="p-chip">Freelancing</span></div>
+            </div>
+            <div class="card p-card am">
+              <div class="p-icon">🚀</div>
+              <span class="badge a" style="margin-bottom:8px;">Startups &amp; Builders</span>
+              <h3 class="h3" style="margin-bottom:8px;">Funding, Summits &amp; Global Lab</h3>
+              <p style="font-size:0.86rem;color:var(--muted);">Test early ideas internationally, pitch to mentors, and access founder summits &amp; funding expos.</p>
+              <div class="p-chips"><span class="p-chip">Pitch Arenas</span><span class="p-chip">Co-Founders</span><span class="p-chip">₹1L Track</span><span class="p-chip">Global Testing</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LIVE PROJECTS + EMBEDDED INTERACTIVE PAN-INDIA SVG MAP -->
+        <div class="container" id="sec-projects" style="padding-top:14px;">
+          <div class="lp-bento">
+            <div class="atlas-box">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <div>
+                  <span class="badge e">🇮🇳 Pan-India Atlas • 45+ Cities</span>
+                  <h3 class="h3" style="margin-top:6px;">Click a hub to inspect reach</h3>
+                </div>
+                <span class="badge v" id="hub-pill">Delhi NCR</span>
+              </div>
+              <svg id="india-svg" viewBox="0 0 420 420" role="img" aria-label="Interactive Pan-India Map">
+                <path d="M168 38 L195 36 L216 58 L226 88 L256 118 L294 132 L338 128 L354 148 L334 176 L310 184 L298 214 L268 242 L248 278 L218 320 L196 374 L178 382 L162 346 L142 296 L112 246 L94 202 L82 162 L114 146 L128 118 L148 88 L156 58 Z" fill="rgba(109,40,217,0.08)" stroke="rgba(109,40,217,0.4)" stroke-width="2"/>
+                <g stroke="rgba(5,150,105,0.3)" stroke-width="1.2" stroke-dasharray="4 4">
+                  <line x1="176" y1="118" x2="128" y2="220"/><line x1="176" y1="118" x2="180" y2="302"/><line x1="176" y1="118" x2="278" y2="196"/><line x1="128" y1="220" x2="146" y2="246"/><line x1="146" y1="246" x2="180" y2="302"/>
+                </g>
+                <g id="map-nodes"></g>
+              </svg>
+              <div id="hub-info" style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:0.82rem;"></div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="margin-bottom:4px;">
+                <h2 class="h2" style="font-size:1.75rem;">Hands-On <span class="grad-text">Live Projects</span></h2>
+                <p style="font-size:0.85rem;color:var(--muted);">Vetted student taskforces executing real corporate assignments nationwide.</p>
+              </div>
+              <div id="lp-tracks" style="display:flex;flex-direction:column;gap:7px;"></div>
+              <div class="mini-est">
+                <div style="display:flex;justify-content:space-between;font-size:0.78rem;font-weight:700;margin-bottom:6px;">
+                  <span>Quick Coverage Estimator</span>
+                  <span id="me-out" style="color:var(--violet);font-family:var(--font-mono);">16 Observers</span>
+                </div>
+                <input type="range" id="me-cities" min="1" max="45" value="8" style="width:100%;accent-color:#6d28d9;">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+                  <span id="me-lbl" style="font-size:0.75rem;color:var(--muted);">8 cities • ~100 locations</span>
+                  <a class="btn btn-primary btn-sm" id="me-wa" href="https://wa.me/918383848516" target="_blank" rel="noopener">Send Brief ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13 ECOSYSTEMS BENTO -->
+        <div class="container" id="sec-eco" style="padding-top:18px;">
+          <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:14px;margin-bottom:22px;">
+            <div>
+              <div class="eyebrow">13+ Specialized Ecosystems</div>
+              <h2 class="h2">Everything <span class="grad-text">Under One Roof</span></h2>
+            </div>
+            <div class="filter-pills" id="eco-filters">
+              <button class="fpill active" data-cat="all">All (13)</button>
+              <button class="fpill" data-cat="soft">🎙️ Soft Skills</button>
+              <button class="fpill" data-cat="hard">📊 Hard Skills</button>
+              <button class="fpill" data-cat="execution">🚀 Execution</button>
+              <button class="fpill" data-cat="wellness">🤍 Wellness</button>
+            </div>
+          </div>
+          <div class="eco-bento" id="eco-grid"></div>
+        </div>
+
+        <!-- COLLEGE CHAPTERS -->
+        <div class="container" id="sec-campus" style="padding-top:12px;">
+          <div class="campus-bento">
+            <div class="campus-top">
+              <div>
+                <div class="eyebrow am">🏛 College &amp; University Partnerships</div>
+                <h2 class="h2" style="font-size:1.85rem;margin-bottom:8px;">Launch an Official InteractUp Chapter</h2>
+                <p style="font-size:0.9rem;color:var(--muted);">Campus competitions, R&amp;D integration, live projects, internships, and international delegations for every discipline.</p>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;">
+                <a class="btn btn-dark" href="https://wa.me/918383848516?text=Open%20a%20College%20Chapter" target="_blank" rel="noopener">Open College Collab</a>
+                <a class="btn btn-outline" href="https://wa.me/918383848516?text=Brand%20%26%20Audit%20Partnerships" target="_blank" rel="noopener">Brand Partnerships</a>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px;">
+              <strong style="font-family:var(--font-display);font-size:0.98rem;">Benefits That You Cannot Ignore</strong>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <button class="sb-toggle" id="cp-prev" style="width:32px;height:32px;min-width:32px;">‹</button>
+                <span id="cp-cnt" style="font-family:var(--font-mono);font-size:0.78rem;font-weight:700;">1 / 7</span>
+                <button class="sb-toggle" id="cp-next" style="width:32px;height:32px;min-width:32px;">›</button>
+              </div>
+            </div>
+            <div class="campus-vp"><div class="campus-track" id="cp-track"></div></div>
+          </div>
+        </div>
+
+        <!-- FAQ + SOCIAL -->
+        <div class="container" style="padding-top:12px;">
+          <div style="text-align:center;max-width:680px;margin:0 auto 26px;">
+            <div class="eyebrow">Public Speaking Guide &amp; FAQ</div>
+            <h2 class="h2">Learn &amp; Practice <span class="grad-text">Globally</span></h2>
+          </div>
+          <div class="faq-grid">
+            <details class="card faq-card" open><summary>How can I practice public speaking online for free? <span>−</span></summary><p>Launch our upgraded Speak Booth for real-time filler detection and WPM coaching, then join weekly Fluency Batches and debates for free.</p></details>
+            <details class="card faq-card"><summary>Can students and professionals worldwide join? <span>+</span></summary><p>Yes. Alongside 45+ Indian campus chapters, InteractUp International hosts online monthly global meets across time zones.</p></details>
+            <details class="card faq-card"><summary>How does InteractUp help overcome stage fear? <span>+</span></summary><p>Supportive Connect Circles pair with progressive live speaking rounds (JAM, Debate, Mock Press, Theatre) and instant feedback.</p></details>
+            <details class="card faq-card"><summary>How can universities or companies partner? <span>+</span></summary><p>Universities launch official Campus Chapters &amp; Immersion cohorts; brands collaborate on managed events and Pan-India live audits.</p></details>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin-top:34px;padding:20px 24px;border-radius:18px;background:var(--surface);border:1px solid var(--line);">
+            <div><strong style="font-family:var(--font-display);font-size:0.96rem;color:var(--ink);">Connect With InteractUp</strong><div style="font-size:0.8rem;color:var(--muted);">Community highlights, live project updates &amp; campus stories.</div></div>
+            <div style="display:flex;gap:8px;"><a class="btn btn-linkedin btn-sm" href="https://www.linkedin.com/company/interactup/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn btn-instagram btn-sm" href="https://www.instagram.com/interactup/" target="_blank" rel="noopener">Instagram ↗</a></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: IMMERSION ==================== -->
+      <section id="view-immersion" class="view-panel">
+        <div class="container">
+          <div class="eyebrow am">🏛️ New Delhi Edition • Institutional Learning</div>
+          <h2 class="h1" style="font-size:clamp(1.9rem,3.4vw,2.8rem);margin-bottom:12px;">Where academic theory meets <span class="grad-text">real-world execution.</span></h2>
+          <p class="lead" style="margin-bottom:26px;">Customizable 2–7 day university immersion programmes in New Delhi combining live market challenges, strategic mind games, and behavioural observation.</p>
+          <div class="hero-kpi-strip" style="margin-bottom:24px;">
+            <div class="kpi-cell"><strong>2–7 Days</strong><span>Flexible Duration</span></div>
+            <div class="kpi-cell"><strong>20+</strong><span>Min Cohort Size</span></div>
+            <div class="kpi-cell"><strong>Delhi</strong><span>Location Hub</span></div>
+            <div class="kpi-cell"><strong>₹3,000</strong><span>Per Student / Day</span></div>
+          </div>
+          <div class="split-2">
+            <div class="card" style="padding:26px;">
+              <h3 class="h3" style="margin-bottom:14px;">Request University Proposal</h3>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+                <input class="input" id="im-u" placeholder="University Name">
+                <input class="input" id="im-f" placeholder="Coordinator Name">
+                <input class="input" id="im-e" placeholder="Official Email">
+                <input class="input" id="im-m" placeholder="Preferred Month">
+              </div>
+              <label style="font-size:0.8rem;font-weight:700;display:flex;justify-content:space-between;">Cohort Size <span id="im-sl" style="color:var(--violet);">40 Students</span></label>
+              <input type="range" id="im-s" min="20" max="200" value="40" style="width:100%;margin:6px 0 14px;accent-color:#6d28d9;">
+              <label style="font-size:0.8rem;font-weight:700;display:flex;justify-content:space-between;">Duration <span id="im-dl" style="color:var(--violet);">3 Days</span></label>
+              <input type="range" id="im-d" min="2" max="7" value="3" style="width:100%;margin:6px 0 10px;accent-color:#6d28d9;">
+            </div>
+            <div class="comp-hero-card" style="padding:28px;">
+              <div><span class="badge a" style="background:rgba(251,191,36,0.2);color:#fde68a;">Cohort Budget Estimate</span><div id="im-tot" style="font-family:var(--font-display);font-size:2.3rem;font-weight:700;margin:10px 0;">₹3,60,000</div><p id="im-br" style="font-size:0.84rem;color:#cbd5e1;">40 students × 3 days × ₹3,000/day</p></div>
+              <button class="btn btn-primary" id="btn-im-wa">Continue to WhatsApp Proposal ↗</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: AI SPEAK BOOTH STUDIO ==================== -->
+      <section id="view-booth" class="view-panel">
+        <div class="container">
+          <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:22px;">
+            <div>
+              <div class="eyebrow em">🎙 AI Vocal Studio</div>
+              <h2 class="h2">The 30–90s <span class="grad-text">Speaker Booth</span></h2>
+              <p class="lead">Real Web Audio mic spectrum, live transcript, automatic amber filler-word detection, WPM pacing &amp; saved session log.</p>
+            </div>
+            <div class="filter-pills" id="b-durs">
+              <button class="fpill active" data-d="30">30s Blitz</button>
+              <button class="fpill" data-d="60">60s JAM</button>
+              <button class="fpill" data-d="90">90s Pitch</button>
+            </div>
+          </div>
+          <div class="studio-grid">
+            <div class="card" style="padding:24px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                <div class="filter-pills" id="b-cats">
+                  <button class="fpill active" data-tc="impromptu">Impromptu</button>
+                  <button class="fpill" data-tc="pitch">Pitch</button>
+                  <button class="fpill" data-tc="interview">Interview</button>
+                </div>
+                <button class="btn btn-outline btn-sm" id="b-new">↻ Prompt</button>
+              </div>
+              <div style="padding:14px 16px;border-radius:12px;background:var(--bg-alt);border:1px solid var(--line);font-weight:700;color:var(--ink);" id="b-topic"></div>
+              <div class="wave-stage">
+                <canvas id="booth-cv"></canvas>
+                <div style="position:absolute;top:12px;left:14px;font-family:var(--font-mono);font-size:0.7rem;color:#e2e8f0;" id="b-stat">● Ready</div>
+                <div style="position:absolute;top:10px;right:14px;font-family:var(--font-mono);font-size:1.3rem;font-weight:700;color:#38bdf8;" id="b-time">30s</div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="btn btn-primary" id="b-live">● Start Live Mic</button>
+                <button class="btn btn-outline" id="b-demo">⚡ Demo Run</button>
+                <button class="btn btn-outline" id="b-stop" style="display:none;">■ Stop &amp; Analyze</button>
+              </div>
+              <div class="transcript" id="b-trans">Speak aloud or tap <strong>Demo Run</strong> to see live filler-word flags...</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div class="card" style="padding:22px;">
+                <h3 class="h3" style="margin-bottom:12px;">Diagnostic Scorecard</h3>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+                  <div class="kpi-cell" style="padding:12px;background:var(--bg-alt);border-radius:12px;"><strong id="b-conf">--</strong><span>Confidence</span></div>
+                  <div class="kpi-cell" style="padding:12px;background:var(--bg-alt);border-radius:12px;"><strong id="b-wpm">--</strong><span>WPM</span></div>
+                  <div class="kpi-cell" style="padding:12px;background:var(--bg-alt);border-radius:12px;"><strong id="b-fill">--</strong><span>Fillers</span></div>
+                  <div class="kpi-cell" style="padding:12px;background:var(--bg-alt);border-radius:12px;"><strong id="b-wc">--</strong><span>Words</span></div>
+                </div>
+                <div id="b-tip" style="margin-top:12px;padding:12px;border-radius:12px;background:var(--violet-soft);font-size:0.82rem;color:var(--ink-2);">Run a check to get AI pacing advice.</div>
+              </div>
+              <div class="card" style="padding:22px;">
+                <h3 class="h3" style="margin-bottom:10px;">Session History</h3>
+                <div id="b-hist" style="display:flex;flex-direction:column;gap:7px;font-size:0.8rem;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: GALLERY ==================== -->
+      <section id="view-gallery" class="view-panel">
+        <div class="container">
+          <div class="eyebrow">🎬 Community Archive</div>
+          <h2 class="h2" style="margin-bottom:22px;">The Live <span class="grad-text">Experience Gallery</span></h2>
+          <div class="promise-grid">
+            <div class="card" style="overflow:hidden;cursor:pointer;" onclick="window.open('https://www.instagram.com/interactup/','_blank')"><div style="aspect-ratio:16/10;background:linear-gradient(145deg,#0f172a,#312e81);display:flex;align-items:center;justify-content:center;color:#fff;font-size:2rem;">▶</div><div style="padding:18px;"><span class="badge r">Reel</span><h3 class="h3" style="margin:6px 0;">Mock Press: Samay Raina</h3><p style="font-size:0.82rem;color:var(--muted);">Confident humor &amp; spontaneous stage skills.</p></div></div>
+            <div class="card" style="overflow:hidden;cursor:pointer;" onclick="window.open('https://www.instagram.com/interactup/','_blank')"><div style="aspect-ratio:16/10;background:linear-gradient(145deg,#1e1b4b,#0f172a);display:flex;align-items:center;justify-content:center;color:#fff;font-size:2rem;">▶</div><div style="padding:18px;"><span class="badge v">Reel</span><h3 class="h3" style="margin:6px 0;">Mock Press: Rahul Gandhi</h3><p style="font-size:0.82rem;color:var(--muted);">High-pressure cross-examination roleplay.</p></div></div>
+            <div class="card" style="overflow:hidden;cursor:pointer;" onclick="window.open('https://www.instagram.com/interactup/','_blank')"><div style="aspect-ratio:16/10;background:linear-gradient(145deg,#064e3b,#0f172a);display:flex;align-items:center;justify-content:center;color:#fff;font-size:2rem;">▶</div><div style="padding:18px;"><span class="badge e">Reel</span><h3 class="h3" style="margin:6px 0;">JAM 2.0 Speaking Clash</h3><p style="font-size:0.82rem;color:var(--muted);">60-second impromptu energy recap.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: STREAK ARENA 3D ==================== -->
+      <section id="view-streak" class="view-panel">
+        <div class="container">
+          <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:20px;">
+            <div>
+              <div class="eyebrow am">🏆 Progressive Block Conquest</div>
+              <h2 class="h2">Streak Arena <span class="grad-text">3D Frontier</span></h2>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <button class="btn btn-primary btn-sm" id="ar-demo">⚡ Demo Season: ON</button>
+              <button class="btn btn-outline btn-sm" id="ar-reset">Reset View</button>
+            </div>
+          </div>
+          <div class="arena-grid">
+            <div class="card" style="padding:16px;">
+              <div class="arena-cv-wrap"><canvas id="arena-cv"></canvas></div>
+              <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:0.74rem;color:var(--muted);margin-top:10px;">
+                <span>Drag to orbit · Scroll to zoom</span><span id="ar-cnt">22 blocks minted</span>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:14px;">
+              <div class="card" style="padding:20px;">
+                <h3 class="h3" style="margin-bottom:6px;">Verify Certificate ID</h3>
+                <p style="font-size:0.76rem;color:var(--muted);margin-bottom:10px;">Try <code>IU-CERT-2026-0001</code> or <code>IU-CERT-2026-0042</code></p>
+                <div style="display:flex;gap:8px;"><input class="input" id="cert-in" placeholder="IU-CERT-2026-0001"><button class="btn btn-primary btn-sm" id="cert-btn">Verify</button></div>
+                <div id="cert-out" style="margin-top:12px;font-size:0.82rem;"></div>
+              </div>
+              <div class="card" style="padding:20px;">
+                <h3 class="h3" style="margin-bottom:10px;">Conquest Leaders</h3>
+                <div id="ar-leaders" style="display:flex;flex-direction:column;gap:7px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: MATCHMAKER ==================== -->
+      <section id="view-matchmaker" class="view-panel">
+        <div class="container" style="max-width:700px;">
+          <div class="card" style="padding:36px;">
+            <div class="eyebrow">✨ Smart Matchmaker</div>
+            <h2 class="h2" style="margin-bottom:6px;">Find Your Perfect <span class="grad-text">Circle</span></h2>
+            <p class="lead" style="margin-bottom:22px;">3 quick questions to route you straight to the best InteractUp clubs &amp; opportunities.</p>
+            <div id="quiz-box"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: ANNOUNCEMENTS ==================== -->
+      <section id="view-announcements" class="view-panel">
+        <div class="container">
+          <div class="eyebrow">Live Hub Console</div>
+          <h2 class="h2" style="margin-bottom:22px;">Announcements &amp; <span class="grad-text">Updates</span></h2>
+          <div class="promise-grid">
+            <div class="card" style="padding:22px;"><span class="badge r">Active Slots • May 2026</span><h3 class="h3" style="margin:8px 0;">Mrs. Shukla's Fluency Chapters</h3><p style="font-size:0.84rem;color:var(--muted);margin-bottom:14px;">2 remaining Mon/Wed slots for 4-person coaching batches.</p><a class="btn btn-primary btn-sm" href="#portal">Book Slot</a></div>
+            <div class="card" style="padding:22px;"><span class="badge v">Meetup • May 2026</span><h3 class="h3" style="margin:8px 0;">Bangalore Connect Circle Mixer</h3><p style="font-size:0.84rem;color:var(--muted);margin-bottom:14px;">Offline chapter mixer for referrals and genuine friendships.</p><a class="btn btn-outline btn-sm" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" target="_blank" rel="noopener">Request Invite ↗</a></div>
+            <div class="card" style="padding:22px;"><span class="badge e">Milestone • 2026</span><h3 class="h3" style="margin:8px 0;">6,000+ Confident Builders</h3><p style="font-size:0.84rem;color:var(--muted);">400+ casing outlines solved across 45+ Indian campuses.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: COMMITTEE ==================== -->
+      <section id="view-committee" class="view-panel">
+        <div class="container">
+          <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:22px;">
+            <div>
+              <div class="eyebrow am">Tenure 2026–2027 • 16 Leaders</div>
+              <h2 class="h2">National Core <span class="grad-text">Committee</span></h2>
+            </div>
+            <input class="input" id="cm-q" placeholder="Search member or trait..." style="max-width:240px;">
+          </div>
+          <div class="comm-grid" id="cm-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: STARTUP ==================== -->
+      <section id="view-startup" class="view-panel">
+        <div class="container">
+          <div class="eyebrow am">Builders Launchpad</div>
+          <h2 class="h2" style="margin-bottom:20px;">Startup <span class="grad-text">Launchpad</span></h2>
+          <div class="split-2">
+            <div class="card" style="padding:26px;"><h3 class="h3" style="margin-bottom:10px;">Weekly Check-in Guidelines</h3><p style="font-size:0.88rem;color:var(--muted);">MVP testing, cross-discipline co-founder matchmaking, and safe weekend venture pitch showcases.</p></div>
+            <div class="card" style="padding:26px;"><h3 class="h3" style="margin-bottom:10px;">Co-Founder Matching Portal</h3><p style="font-size:0.86rem;color:var(--muted);margin-bottom:14px;">Submit your startup outline and complementary skills needed.</p><a class="btn btn-primary" href="https://forms.gle/HYiU5XBBmQqhFTzx6" target="_blank" rel="noopener">Submit Pitch Deck ↗</a></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: NUTRIENTS ==================== -->
+      <section id="view-nutrients" class="view-panel">
+        <div class="container">
+          <div class="eyebrow">Peer Intellectual Hub</div>
+          <h2 class="h2" style="margin-bottom:20px;">Mind <span class="grad-text">Nutrients</span></h2>
+          <div class="split-2">
+            <div class="card" style="padding:26px;"><h3 class="h3" style="margin-bottom:10px;">How It Operates</h3><p style="font-size:0.88rem;color:var(--muted);">Groups of 6–7 study AI workflows, valuations, policy &amp; strategy independently and teach in 10 minutes.</p></div>
+            <div class="card" style="padding:26px;"><h3 class="h3" style="margin-bottom:10px;">Apply to Invite-Only Circle</h3><p style="font-size:0.86rem;color:var(--muted);margin-bottom:14px;">Secure your invitation badge for the next micro-sharing cohort.</p><a class="btn btn-primary" href="https://forms.gle/HPDf9FKAobU9k91t7" target="_blank" rel="noopener">Apply for Invite ↗</a></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: ADMIN CONSOLE ==================== -->
+      <section id="view-admin" class="view-panel">
+        <div id="admin-root"></div>
+      </section>
+
+      <!-- ==================== SHARED PORTAL ==================== -->
+      <section id="portal" class="container" style="border-top:1px solid var(--line);">
+        <div style="text-align:center;max-width:680px;margin:0 auto 28px;">
+          <div class="eyebrow em">Free Open Registrations</div>
+          <h2 class="h2">Centralized <span class="grad-text">Application Portal</span></h2>
+        </div>
+        <div class="portal-grid" id="portal-grid"></div>
+      </section>
+
+      <!-- ==================== FOOTER ==================== -->
+      <footer class="footer">
+        <div class="footer-grid">
+          <div><strong style="font-family:var(--font-display);font-size:1.15rem;color:var(--ink);">InteractUp</strong><p style="font-size:0.84rem;color:var(--muted);margin-top:6px;max-width:340px;">A global community of student builders and creative minds, upskilling, networking, and growing beyond limits.</p></div>
+          <div><div style="font-family:var(--font-mono);font-size:0.68rem;color:var(--muted);margin-bottom:8px;">QUICK NAV</div><div style="display:flex;flex-direction:column;gap:5px;align-items:flex-start;"><button style="background:none;border:none;font-size:0.82rem;font-weight:600;cursor:pointer;" data-view="home">Home Lounge</button><button style="background:none;border:none;font-size:0.82rem;font-weight:600;cursor:pointer;" data-view="booth">Speak Booth</button><button style="background:none;border:none;font-size:0.82rem;font-weight:600;cursor:pointer;" data-view="streak">Streak Arena</button><button style="background:none;border:none;font-size:0.82rem;font-weight:600;cursor:pointer;" data-view="committee">Core Committee</button></div></div>
+          <div><div style="font-family:var(--font-mono);font-size:0.68rem;color:var(--muted);margin-bottom:8px;">PARTNERSHIPS</div><a class="btn btn-primary btn-sm" href="https://wa.me/918383848516" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div>
+        </div>
+        <div style="max-width:1200px;margin:18px auto 0;font-size:0.76rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+          <span>© 2026 InteractUp by <strong>Team Telugu</strong> • NEXUS National Hackathon Submission.</span>
+          <span style="font-family:var(--font-mono);">Press Ctrl+K for Command Search</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Floating AI Concierge -->
+  <button class="ai-fab" id="ai-fab">✨ Ask InteractUp</button>
+  <div class="ai-drawer" id="ai-drawer">
+    <div style="padding:13px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;background:var(--violet-soft);">
+      <strong style="font-family:var(--font-display);font-size:0.9rem;color:var(--ink);">InteractUp Assistant</strong>
+      <button class="sb-toggle" id="ai-close" style="width:28px;height:28px;min-width:28px;">×</button>
+    </div>
+    <div id="ai-msgs" style="flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:0.82rem;">
+      <div style="background:var(--bg-alt);padding:9px 12px;border-radius:12px;align-self:flex-start;">Ask about stage fear, hackathons, live projects, certificates, or Delhi immersion!</div>
+    </div>
+    <form id="ai-form" style="display:flex;gap:6px;padding:10px;border-top:1px solid var(--line);">
+      <input class="input" id="ai-in" placeholder="Type a question..." style="padding:8px 10px;font-size:0.8rem;">
+      <button class="btn btn-primary btn-sm" type="submit">→</button>
+    </form>
+  </div>
+
+  <div class="modal-ov" id="modal-ov"><div class="modal-card" id="modal-card"></div></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
